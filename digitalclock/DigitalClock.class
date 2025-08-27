@@ -1,0 +1,43 @@
+// Source code is decompiled from a .class file using FernFlower decompiler.
+import java.awt.Component;
+import java.awt.Font;
+import java.text.SimpleDateFormat;
+import java.util.Calendar;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.SwingUtilities;
+import javax.swing.Timer;
+
+public class DigitalClock extends JFrame {
+   private JLabel timeLabel;
+   private SimpleDateFormat timeFormat;
+
+   public DigitalClock() {
+      this.setTitle("Digital Clock");
+      this.setSize(300, 150);
+      this.setDefaultCloseOperation(3);
+      this.setLocationRelativeTo((Component)null);
+      this.timeLabel = new JLabel();
+      this.timeLabel.setFont(new Font("Monospaced", 1, 40));
+      this.timeLabel.setHorizontalAlignment(0);
+      this.add(this.timeLabel, "Center");
+      this.timeFormat = new SimpleDateFormat("HH:mm:ss");
+      Timer var1 = new Timer(1000, (var1x) -> {
+         this.updateClock();
+      });
+      var1.start();
+      this.updateClock();
+   }
+
+   private void updateClock() {
+      Calendar var1 = Calendar.getInstance();
+      String var2 = this.timeFormat.format(var1.getTime());
+      this.timeLabel.setText(var2);
+   }
+
+   public static void main(String[] var0) {
+      SwingUtilities.invokeLater(() -> {
+         (new DigitalClock()).setVisible(true);
+      });
+   }
+}
