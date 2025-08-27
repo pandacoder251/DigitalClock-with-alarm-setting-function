@@ -17,3 +17,19 @@ A simple **Java Swing** application that displays a live digital clock and allow
 
 ---
 
+## 👩‍💻 About the Developer
+
+**Pousali Dolai**  
+2nd-year B.Tech CSE student @ ITER SOA  
+Passionate about **web development** & **sustainable tech 🌍**
+
+### 💼 Core Skills
+- Frontend: HTML, CSS, JavaScript, Tailwind CSS
+- Python, Java
+- Content Writing & Blogging
+- Team Collaboration
+
+### 🚀 Highlights
+- Built **10+ frontend projects**
+- Currently learning: **Three.js, Next.js, DSA, Python, AI prompts**
+- Goal: Master **Full Stack Development** and explore **AI Design**
